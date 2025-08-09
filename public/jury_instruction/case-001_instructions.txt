@@ -1,0 +1,29 @@
+ID: instruction_1754772475634
+Date: 2025-08-09
+Order: 1
+Instruction: That [name of plaintiff] and [name of defendant] entered into a contract;
+
+ID: instruction_1754772480358
+Date: 2025-08-09
+Order: 2
+Instruction: That [name of plaintiff] did all, or substantially all, of the significant things that the contract required [him/her/nonbinary pronoun/it] to do; [or] That [name of plaintiff] was excused from having to [specify things that plaintiff did not do, e.g., obtain a guarantor or the contract];
+
+ID: instruction_1754772483045
+Date: 2025-08-09
+Order: 3
+Instruction: That [specify occurrence of all conditions required by the contract for [name of defendant]'s performance, e.g., the property was rezoned for residential use]; [or] That [specify condition(s) that did not occur] [was/were] [waived/excused];
+
+ID: instruction_1754772486238
+Date: 2025-08-09
+Order: 4
+Instruction: That [name of defendant] failed to do something that the contract required [him/her/nonbinary pronoun/it] to do; [or] That [name of defendant] did something that the contract prohibited [him/her/nonbinary pronoun/it] from doing;
+
+ID: instruction_1754772489479
+Date: 2025-08-09
+Order: 5
+Instruction: That [name of plaintiff] was harmed; and
+
+ID: instruction_1754772493046
+Date: 2025-08-09
+Order: 6
+Instruction: That [name of defendant]'s breach of contract was a substantial factor in causing [name of plaintiff]'s harm.

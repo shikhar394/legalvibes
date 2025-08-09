@@ -1,0 +1,21 @@
+Sent: May 10, 2024, 3:00 PM EDT
+From: Sarah Fontana (sarah@fontanaenterprises.com)
+To: James Carter (james@horizoncontractors.com)
+Subject: Partial Payment for May Invoice
+
+Dear James,
+We’ve paid 50% of your May invoice (,000) due to unresolved issues with the HVAC system. Please rectify the installation issues before we release the balance.
+Best,
+Sarah
+
+Response: May 11, 2024, 8:30 AM EDT
+From: James Carter (james@horizoncontractors.com)
+To: Sarah Fontana (sarah@fontanaenterprises.com)
+Subject: Re: Partial Payment for May Invoice
+
+Hi Sarah,
+The HVAC issues stem from a defective unit supplied by your approved vendor. We’re working with them for a replacement. I’ll update you by May 13.
+Regards,
+James
+
+

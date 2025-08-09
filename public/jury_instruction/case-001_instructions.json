@@ -1,0 +1,85 @@
+[
+  {
+    "id": "instruction_1704123456789",
+    "instruction": "That [name of plaintiff] and [name of defendant] entered into a contract;",
+    "dateCreated": "2024-01-15",
+    "order": 1,
+    "related_messages": [
+      "email1.txt",
+      "email3.txt"
+    ],
+    "related_texts": [
+      "text1.txt"
+    ]
+  },
+  {
+    "id": "instruction_1704123567890",
+    "instruction": "That [name of plaintiff] did all, or substantially all, of the significant things that the contract required [him/her/nonbinary pronoun/it] to do [or] That [name of plaintiff] was excused from having to [specify things that plaintiff did not do, e.g., obtain a guarantor or the contract];",
+    "dateCreated": "2024-01-15",
+    "order": 2,
+    "related_messages": [
+      "email2.txt",
+      "email4.txt"
+    ],
+    "related_texts": [
+      "text2.txt",
+      "text3.txt"
+    ]
+  },
+  {
+    "id": "instruction_1704123678901",
+    "instruction": "That [specify occurrence of all conditions required by the contract for [name of defendant]'s performance, e.g., the property was rezoned for residential use] [or] That [specify condition(s) that did not occur] [was/were] [waived/excused]",
+    "dateCreated": "2024-01-16",
+    "order": 3,
+    "related_messages": [
+      "email5.txt",
+      "email6.txt"
+    ],
+    "related_texts": [
+      "text4.txt",
+      "text5.txt"
+    ]
+  },
+  {
+    "id": "instruction_170412367892",
+    "instruction": "That [name of defendant] failed to do something that the contract required [him/her/nonbinary pronoun/it] to do;[or] That [name of defendant] did something that the contract prohibited [him/her/nonbinary pronoun/it] from doing;",
+    "dateCreated": "2024-01-16",
+    "order": 4,
+    "related_messages": [
+      "email7.txt",
+      "email8.txt"
+    ],
+    "related_texts": [
+      "text6.txt",
+      "text7.txt"
+    ]
+  },
+  {
+    "id": "instruction_170412367893",
+    "instruction": "That [name of plaintiff] was harmed; and;",
+    "dateCreated": "2024-01-16",
+    "order": 5,
+    "related_messages": [
+      "email7.txt",
+      "email8.txt"
+    ],
+    "related_texts": [
+      "text6.txt",
+      "text7.txt"
+    ]
+  },
+  {
+    "id": "instruction_170412367894",
+    "instruction": "That [name of defendant]'s breach of contract was a substantial factor in causing [name of plaintiff]'s harm.",
+    "dateCreated": "2024-01-16",
+    "order": 6,
+    "related_messages": [
+      "email9.txt",
+      "email10.txt"
+    ],
+    "related_texts": [
+      "text8.txt",
+      "text9.txt"
+    ]
+  }
+]
